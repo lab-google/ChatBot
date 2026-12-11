@@ -22,7 +22,7 @@
 }
 ```
 
-LINE 訊息包含關鍵字時，機器人會從 `https://raw.githubusercontent.com/hub-google/ChatBot/main/Data/` 讀取對應檔案做為回答參考。一次最多讀取兩筆匹配，內容有長度限制。不匹配就使用一般閒聊模式。
+LINE 訊息包含關鍵字時，機器人會從 `https://raw.githubusercontent.com/lab-google/ChatBot/main/Data/` 讀取對應檔案做為回答參考。一次最多讀取兩筆匹配，內容有長度限制。不匹配就使用一般閒聊模式。
 
 ## Excel 檔案
 

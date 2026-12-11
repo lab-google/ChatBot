@@ -9,7 +9,7 @@ export const BACKUP_MODELS = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite"] 
 export const VOICE_TAG="#說話";
 export const IMAGE_TAG="#圖片";
 export const VOICE_QUOTA_TEXT="沒有Token說話了，只能打字回覆你啦。";
-const DEFAULT_KNOWLEDGE_INDEX = "https://raw.githubusercontent.com/hub-google/ChatBot/main/Data/index.json";
+const DEFAULT_KNOWLEDGE_INDEX = "https://raw.githubusercontent.com/lab-google/ChatBot/main/Data/index.json";
 export const KNOWLEDGE_INDEX = Deno.env.get("LINE_AI_KNOWLEDGE_INDEX") || DEFAULT_KNOWLEDGE_INDEX;
 const textHeaders = {"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"};
 export const adminKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ||
